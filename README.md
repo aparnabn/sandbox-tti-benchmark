@@ -1,5 +1,7 @@
 # Sandbox time-to-interactive benchmark
 
+[![CI](https://github.com/aparnabn/sandbox-tti-benchmark/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/aparnabn/sandbox-tti-benchmark/actions/workflows/ci.yml)
+
 Honest, reproducible benchmarks for code-execution sandbox platforms: **time to interactive** (create, wait until ready, run a first command) in sequential and escalating burst shapes, plus a **latency breakdown** that separates network, API and provisioning time.
 
 > **How this was built:** outcome-directed agentic engineering. Aparna Narayana wrote the specs, test harnesses, acceptance gates and verification loops; AI coding agents wrote much of the code; she reviewed, tested and decided what shipped.
