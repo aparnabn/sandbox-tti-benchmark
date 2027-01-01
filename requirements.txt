@@ -1,0 +1,1 @@
+# Standard library only (Python 3.10+). The latency breakdown additionally needs the curl command-line tool.

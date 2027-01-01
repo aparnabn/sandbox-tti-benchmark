@@ -1,0 +1,65 @@
+{
+  "note": "SYNTHETIC EXAMPLE - not measured",
+  "runs": [
+    {
+      "label": "sequential",
+      "mode": "sequential",
+      "concurrency": 1,
+      "success_rate": 1,
+      "stats_ms": {
+        "n": 5,
+        "min": 1210,
+        "median": 1380,
+        "mean": 1402,
+        "p95": 1610,
+        "p99": 1650,
+        "max": 1660
+      },
+      "wall_ms": 7120,
+      "errors": {},
+      "composite": 71.4
+    },
+    {
+      "label": "burst-10",
+      "mode": "concurrent",
+      "concurrency": 10,
+      "success_rate": 1,
+      "stats_ms": {
+        "n": 10,
+        "min": 1300,
+        "median": 1520,
+        "mean": 1590,
+        "p95": 2210,
+        "p99": 2290,
+        "max": 2310
+      },
+      "wall_ms": 2400,
+      "errors": {},
+      "composite": 64.9
+    },
+    {
+      "label": "burst-25",
+      "mode": "concurrent",
+      "concurrency": 25,
+      "success_rate": 0.92,
+      "stats_ms": {
+        "n": 23,
+        "min": 1500,
+        "median": 2900,
+        "mean": 3100,
+        "p95": 5200,
+        "p99": 5600,
+        "max": 5700
+      },
+      "wall_ms": 6100,
+      "errors": {
+        "create_http_503": 2
+      },
+      "composite": 41
+    }
+  ],
+  "cleanup": {
+    "owned": 40,
+    "removed": 40
+  }
+}
